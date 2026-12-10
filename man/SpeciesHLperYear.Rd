@@ -59,5 +59,8 @@ SpeciesHLperYear("SP-NORTH", 2020, 4, esp = 127023)
 }
 \seealso{
 \code{\link{SpeciesCAperYear}}, \code{\link{GetAlkDTR.NeAtl64}}
+
+Other DATRAS: 
+\code{\link{IBTSHaulCatch}()}
 }
 \concept{DATRAS}

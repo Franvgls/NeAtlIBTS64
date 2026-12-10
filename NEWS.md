@@ -1,3 +1,14 @@
+# NeAtlIBTS64 (development)
+
+## New functions
+
+* `IBTSHaulCatch()`: total catch per haul in number and weight (kg) of a
+  species (entered by AphiaID) for a survey/year/quarter, from DATRAS HH
+  and HL. Uses `TotalNo`/`CatCatchWgt` per catch category (fallback
+  `sum(HLNoAtLngt) * SubFactor`), handles DataType R/C, includes zero
+  hauls and standardises to the survey standard haul duration
+  (30 min SP-NORTH/SP-PORC, 60 min SP-ARSA).
+
 # NeAtlIBTS64 0.0.5
 
 ## New functions
